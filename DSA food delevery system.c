@@ -48,6 +48,21 @@ struct Order* addOrder(struct Order *head) {
 
     printf("Enter Order ID: ");
     scanf("%d", &newNode->orderId);
+    
+    struct Order *temp = head;
+
+while (temp != NULL) {
+
+    if (temp->orderId == newNode->orderId) {
+
+        printf("Error! Order ID already exists.\n");
+
+        free(newNode);
+        return head;
+    }
+
+    temp = temp->next;
+}
 
     printf("Enter Customer Name: ");
     scanf(" %49[^\n]", newNode->customerName);
