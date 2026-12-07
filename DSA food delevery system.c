@@ -53,7 +53,7 @@ struct Order* addOrder(struct Order *head) {
 
 while (temp != NULL) {
 
-    if (temp->orderId == newNode->orderId) {
+    if (temp->orderId == newNode->orderId && temp->status !=2) {
 
         printf("Error! Order ID already exists.\n");
 
