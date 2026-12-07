@@ -85,7 +85,7 @@ It allows available delivery agents to be assigned repeatedly and helps maintain
 
 Step 1: Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/Food-delivery-order-scheduling-system.git
+git clone https://github.com/amitpraj036/Food-delivery-order-scheduling-system.git
 
 Step 2: Navigate to the Project Directory
 
